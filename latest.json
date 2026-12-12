@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 39,
-    "notes": "«Увал» в наказаниях у статей УК, за которые госслужащего увольняют (ПК 12.5).",
-    "setup_version": 39,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v39/RMRP_PATRUL_Setup.exe"
+    "version": 40,
+    "notes": "Блокнот поверх игры: Ctrl+F9 или кнопка ✎ — маленькое окно для записей, текст сохраняется сам.",
+    "setup_version": 40,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v40/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
