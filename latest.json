@@ -6,8 +6,8 @@
     "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v38/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
-    "build": 46,
-    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-46/RMRP_PATRUL.apk",
-    "notes": "Трудовой кодекс теперь отдельной кнопкой «ТК» в Законах."
+    "build": 47,
+    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-47/RMRP_PATRUL.apk",
+    "notes": "«Увал» в наказаниях у статей УК, за которые увольняют госслужащих (ПК 12.5); база на 08.12."
   }
 }
