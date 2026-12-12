@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 40,
-    "notes": "Блокнот поверх игры: Ctrl+F9 или кнопка ✎ — маленькое окно для записей, текст сохраняется сам.",
-    "setup_version": 40,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v40/RMRP_PATRUL_Setup.exe"
+    "version": 41,
+    "notes": "«Закреплённые» как в режиме «на посту»: статья, короткое наказание и «+».",
+    "setup_version": 41,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v41/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
