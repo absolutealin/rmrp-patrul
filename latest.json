@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 38,
-    "notes": "Законы → «ТК»: Трудовой кодекс отдельной кнопкой.",
-    "setup_version": 38,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v38/RMRP_PATRUL_Setup.exe"
+    "version": 39,
+    "notes": "«Увал» в наказаниях у статей УК, за которые госслужащего увольняют (ПК 12.5).",
+    "setup_version": 39,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v39/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
