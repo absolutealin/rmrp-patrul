@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 41,
-    "notes": "«Закреплённые» как в режиме «на посту»: статья, короткое наказание и «+».",
-    "setup_version": 41,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v41/RMRP_PATRUL_Setup.exe"
+    "version": 42,
+    "notes": "«Закреплённые»: полные названия статей.",
+    "setup_version": 42,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v42/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
