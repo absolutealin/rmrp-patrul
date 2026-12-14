@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 44,
-    "notes": "Снимки: после Ctrl+F8 выбираете, что на снимке (штраф, арест, ВУ, поставки…), и он ложится в папку недели и категории.",
-    "setup_version": 44,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v44/RMRP_PATRUL_Setup.exe"
+    "version": 45,
+    "notes": "Исправлена смена горячих клавиш в Настройках и клавиш биндов.",
+    "setup_version": 45,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v45/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
