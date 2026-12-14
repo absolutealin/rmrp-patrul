@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 63,
-    "notes": "Снова только ГИБДД: фракции и серверы убраны.",
-    "setup_version": 63,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v63/RMRP_PATRUL_Setup.exe"
+    "version": 64,
+    "notes": "Устав ГИБДД по серверам: выберите сервер — откроется его устав.",
+    "setup_version": 64,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v64/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
