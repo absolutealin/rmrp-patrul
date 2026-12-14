@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 56,
-    "notes": "Вкладка «Фракция» вместо «ГИБДД»: выбор фракции, её обзор, обязанности, устав и инструменты.",
-    "setup_version": 56,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v56/RMRP_PATRUL_Setup.exe"
+    "version": 58,
+    "notes": "Свои звания и тесты у каждой фракции, плавная прокрутка.",
+    "setup_version": 58,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v58/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
