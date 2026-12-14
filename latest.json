@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 49,
-    "notes": "Бинды надёжно работают и при свёрнутой программе.",
-    "setup_version": 49,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v49/RMRP_PATRUL_Setup.exe"
+    "version": 50,
+    "notes": "Бинды: если игра запущена от администратора — программа предложит перезапуститься так же, иначе Windows не пропускает нажатия.",
+    "setup_version": 50,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v50/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
