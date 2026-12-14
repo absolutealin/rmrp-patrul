@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 58,
-    "notes": "Свои звания и тесты у каждой фракции, плавная прокрутка.",
-    "setup_version": 58,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v58/RMRP_PATRUL_Setup.exe"
+    "version": 59,
+    "notes": "Каждый стиль меняет и расположение элементов, как на своей картинке.",
+    "setup_version": 59,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v59/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
