@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 53,
-    "notes": "Раздел «Реплики» убран.",
-    "setup_version": 53,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v53/RMRP_PATRUL_Setup.exe"
+    "version": 54,
+    "notes": "«Закреплённые»: под каждой частью статьи — за что она.",
+    "setup_version": 54,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v54/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
