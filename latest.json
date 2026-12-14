@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 42,
-    "notes": "«Закреплённые»: полные названия статей.",
-    "setup_version": 42,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v42/RMRP_PATRUL_Setup.exe"
+    "version": 43,
+    "notes": "Бинды: готовые сообщения в чат по клавише или коду (.док). Снимок экрана — Ctrl+F8, в папку по датам.",
+    "setup_version": 43,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v43/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
