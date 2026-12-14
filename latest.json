@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 60,
-    "notes": "Стили меняют шрифты, шапку, поиск; картинки стилей — настоящие снимки программы.",
-    "setup_version": 60,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v60/RMRP_PATRUL_Setup.exe"
+    "version": 61,
+    "notes": "Плавная прокрутка без задержек.",
+    "setup_version": 61,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v61/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
