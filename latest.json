@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 62,
-    "notes": "Выбор сервера: фракции и уставы именно вашего сервера.",
-    "setup_version": 62,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v62/RMRP_PATRUL_Setup.exe"
+    "version": 63,
+    "notes": "Снова только ГИБДД: фракции и серверы убраны.",
+    "setup_version": 63,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v63/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
