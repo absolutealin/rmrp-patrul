@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 46,
-    "notes": "Снимки нумеруются 1, 2, 3… в каждой папке; в «Другое» можно написать, что это было.",
-    "setup_version": 46,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v46/RMRP_PATRUL_Setup.exe"
+    "version": 47,
+    "notes": "Бинды: нажатия для игры стали «длиннее»; снимок без выбора папки не сохраняется.",
+    "setup_version": 47,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v47/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
