@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 51,
-    "notes": "Бинды убраны. Скриншоты остались: ГИБДД → «Скриншоты».",
-    "setup_version": 51,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v51/RMRP_PATRUL_Setup.exe"
+    "version": 52,
+    "notes": "Раздел «Бинды» убран полностью; скриншоты настраиваются в Настройках.",
+    "setup_version": 52,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v52/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
