@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 55,
-    "notes": "Настройки → «Оформление»: 9 готовых стилей на выбор и настройка каждой части.",
-    "setup_version": 55,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v55/RMRP_PATRUL_Setup.exe"
+    "version": 56,
+    "notes": "Вкладка «Фракция» вместо «ГИБДД»: выбор фракции, её обзор, обязанности, устав и инструменты.",
+    "setup_version": 56,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v56/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
