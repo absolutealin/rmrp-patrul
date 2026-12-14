@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 54,
-    "notes": "«Закреплённые»: под каждой частью статьи — за что она.",
-    "setup_version": 54,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v54/RMRP_PATRUL_Setup.exe"
+    "version": 55,
+    "notes": "Настройки → «Оформление»: 9 готовых стилей на выбор и настройка каждой части.",
+    "setup_version": 55,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v55/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
