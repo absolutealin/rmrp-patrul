@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 48,
-    "notes": "Кодовые слова в чате: слово + пробел заменяется текстом бинда (в любой раскладке).",
-    "setup_version": 48,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v48/RMRP_PATRUL_Setup.exe"
+    "version": 49,
+    "notes": "Бинды надёжно работают и при свёрнутой программе.",
+    "setup_version": 49,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v49/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
