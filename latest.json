@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 64,
-    "notes": "Устав ГИБДД по серверам: выберите сервер — откроется его устав.",
-    "setup_version": 64,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v64/RMRP_PATRUL_Setup.exe"
+    "version": 65,
+    "notes": "Новое окно «Синий штаб» с тремя темами, звание в Патруле, скриншоты = баллы, пошаговая остановка поверх игры, «Угадай статью», напарник Рекс.",
+    "setup_version": 65,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v65/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
