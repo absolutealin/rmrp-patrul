@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 66,
-    "notes": "Прозрачное окно в игре, быстрый поиск поверх игры, шпаргалка «зажми и смотри», карта поставок, «Что изменилось», новое оформление блокнота и скриншотов.",
-    "setup_version": 66,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v66/RMRP_PATRUL_Setup.exe"
+    "version": 67,
+    "notes": "Исправлены лаги мыши и вылет при закреплении окна. Поиск с опечатками и сленгом, подсказки, «Только наказания», «Коротко», сравнение статей, папки закреплённых.",
+    "setup_version": 67,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v67/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
