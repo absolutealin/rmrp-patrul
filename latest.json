@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 65,
-    "notes": "Новое окно «Синий штаб» с тремя темами, звание в Патруле, скриншоты = баллы, пошаговая остановка поверх игры, «Угадай статью», напарник Рекс.",
-    "setup_version": 65,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v65/RMRP_PATRUL_Setup.exe"
+    "version": 66,
+    "notes": "Прозрачное окно в игре, быстрый поиск поверх игры, шпаргалка «зажми и смотри», карта поставок, «Что изменилось», новое оформление блокнота и скриншотов.",
+    "setup_version": 66,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v66/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
