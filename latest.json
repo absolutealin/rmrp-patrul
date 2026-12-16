@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 71,
-    "notes": "Шпаргалка «зажми и смотри» показывает все закреплённые и все их части.",
-    "setup_version": 71,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v71/RMRP_PATRUL_Setup.exe"
+    "version": 72,
+    "notes": "Исправлено: скриншот не сохранялся. Погоны как настоящие.",
+    "setup_version": 72,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v72/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
