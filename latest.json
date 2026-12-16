@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 67,
-    "notes": "Исправлены лаги мыши и вылет при закреплении окна. Поиск с опечатками и сленгом, подсказки, «Только наказания», «Коротко», сравнение статей, папки закреплённых.",
-    "setup_version": 67,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v67/RMRP_PATRUL_Setup.exe"
+    "version": 68,
+    "notes": "Скриншоты называются «Среда (Штрафы) (3)»: день недели, действие и номер за неделю.",
+    "setup_version": 68,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v68/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
