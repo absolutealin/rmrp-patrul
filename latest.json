@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 69,
-    "notes": "Новый логотип и баннер RMRP PATRUL.",
-    "setup_version": 69,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v69/RMRP_PATRUL_Setup.exe"
+    "version": 70,
+    "notes": "Исправлено зависание при закреплении/откреплении. Погоны ГИБДД, Ctrl+J «На посту», быстрый поиск остаётся поверх игры.",
+    "setup_version": 70,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v70/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 47,
