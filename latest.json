@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 72,
-    "notes": "Исправлено: скриншот не сохранялся. Погоны как настоящие.",
-    "setup_version": 72,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v72/RMRP_PATRUL_Setup.exe"
+    "version": 73,
+    "notes": "Горячие клавиши на полной клавиатуре: на каждой клавише видно действие, картинка обновляется сразу после изменения. Звёзды на погонах подполковника и полковника стоят на просветах.",
+    "setup_version": 73,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v73/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 54,
