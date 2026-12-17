@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 77,
-    "notes": "Панель задач Windows больше не выскакивает поверх игры, когда открываете программу (Ctrl+F10).",
-    "setup_version": 77,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v77/RMRP_PATRUL_Setup.exe"
+    "version": 78,
+    "notes": "Скриншот больше не забирает фокус у игры: после выбора папки сразу играете, Esc не нужен.",
+    "setup_version": 78,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v78/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 60,
