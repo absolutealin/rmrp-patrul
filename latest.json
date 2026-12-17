@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 78,
-    "notes": "Скриншот больше не забирает фокус у игры: после выбора папки сразу играете, Esc не нужен.",
-    "setup_version": 78,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v78/RMRP_PATRUL_Setup.exe"
+    "version": 79,
+    "notes": "Окно выбора папки скриншота снова появляется. После скрытия программы и после скриншота Esc в игре не нужен.",
+    "setup_version": 79,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v79/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 60,
