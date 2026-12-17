@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 82,
-    "notes": "Окно выбора папки скриншота работает как главное окно: пока оно открыто, игра не крутит камеру и не бьёт; после выбора сразу играете.",
-    "setup_version": 82,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v82/RMRP_PATRUL_Setup.exe"
+    "version": 83,
+    "notes": "Убран лаймовый указатель в окне выбора папки скриншота, там обычный курсор.",
+    "setup_version": 83,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v83/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 61,
