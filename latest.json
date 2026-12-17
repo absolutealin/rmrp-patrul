@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 83,
-    "notes": "Убран лаймовый указатель в окне выбора папки скриншота, там обычный курсор.",
-    "setup_version": 83,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v83/RMRP_PATRUL_Setup.exe"
+    "version": 84,
+    "notes": "Праздничное оформление: снег под Новый год, салют 9 мая и 10 ноября, конфетти в День ГИБДД. Выключается в настройках.",
+    "setup_version": 84,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v84/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 62,
