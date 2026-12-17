@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 80,
-    "notes": "Окно выбора папки скриншота забирает мышь у игры (камера не крутится, клик не бьёт). Окно не остаётся пустым после Ctrl+F10. Много исправлений.",
-    "setup_version": 80,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v80/RMRP_PATRUL_Setup.exe"
+    "version": 81,
+    "notes": "Окно выбора папки скриншота забирает мышь у игры: камера не крутится, клик не бьёт; в окне свой указатель.",
+    "setup_version": 81,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v81/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 61,
