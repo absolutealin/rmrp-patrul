@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 76,
-    "notes": "Скриншот больше не сворачивает игру (карта на месте, Esc не нужен). Окно запоминает место и размер между запусками.",
-    "setup_version": 76,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v76/RMRP_PATRUL_Setup.exe"
+    "version": 77,
+    "notes": "Панель задач Windows больше не выскакивает поверх игры, когда открываете программу (Ctrl+F10).",
+    "setup_version": 77,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v77/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 60,
