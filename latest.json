@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 79,
-    "notes": "Окно выбора папки скриншота снова появляется. После скрытия программы и после скриншота Esc в игре не нужен.",
-    "setup_version": 79,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v79/RMRP_PATRUL_Setup.exe"
+    "version": 80,
+    "notes": "Окно выбора папки скриншота забирает мышь у игры (камера не крутится, клик не бьёт). Окно не остаётся пустым после Ctrl+F10. Много исправлений.",
+    "setup_version": 80,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v80/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 60,
