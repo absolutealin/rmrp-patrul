@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 81,
-    "notes": "Окно выбора папки скриншота забирает мышь у игры: камера не крутится, клик не бьёт; в окне свой указатель.",
-    "setup_version": 81,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v81/RMRP_PATRUL_Setup.exe"
+    "version": 82,
+    "notes": "Окно выбора папки скриншота работает как главное окно: пока оно открыто, игра не крутит камеру и не бьёт; после выбора сразу играете.",
+    "setup_version": 82,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v82/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 61,
