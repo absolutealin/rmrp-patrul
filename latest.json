@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 73,
-    "notes": "Горячие клавиши на полной клавиатуре: на каждой клавише видно действие, картинка обновляется сразу после изменения. Звёзды на погонах подполковника и полковника стоят на просветах.",
-    "setup_version": 73,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v73/RMRP_PATRUL_Setup.exe"
+    "version": 74,
+    "notes": "Шпаргалка открывается мгновенно, без задержки.",
+    "setup_version": 74,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v74/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 56,
