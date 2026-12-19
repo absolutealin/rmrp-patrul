@@ -6,8 +6,8 @@
     "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v84/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
-    "build": 71,
-    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-71/RMRP_PATRUL.apk",
+    "build": 72,
+    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-72/RMRP_PATRUL.apk",
     "notes": "«Увал» в наказаниях у статей УК, за которые увольняют госслужащих (ПК 12.5); база на 08.12."
   }
 }
