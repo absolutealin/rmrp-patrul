@@ -6,8 +6,8 @@
     "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v84/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
-    "build": 73,
-    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-73/RMRP_PATRUL.apk",
-    "notes": "«Увал» в наказаниях у статей УК, за которые увольняют госслужащих (ПК 12.5); база на 08.12."
+    "build": 74,
+    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-74/RMRP_PATRUL.apk",
+    "notes": "Новый интерфейс как на ПК: панель вкладок снизу, знаки, изменения законов, звания и опыт, праздничное оформление. База на 14.12."
   }
 }
