@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 89,
-    "notes": "Приказы: «ГИБДД → Приказ». Назначить, снять с должности, повысить или понизить в звании, уволить, взыскание, благодарность. PDF и фото, своя печать и подпись.",
-    "setup_version": 89,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v89/RMRP_PATRUL_Setup.exe"
+    "version": 90,
+    "notes": "Приказ: убраны линии под датой и номером.",
+    "setup_version": 90,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v90/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
