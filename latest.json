@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 93,
-    "notes": "Снег на Главной: лепите снеговика мышкой прямо в окне и одевайте его в форму. Без кнопок. Пока вы в игре, снег не рисуется и FPS не падает.",
-    "setup_version": 93,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v93/RMRP_PATRUL_Setup.exe"
+    "version": 94,
+    "notes": "Контроль срока предписаний: программа напомнит поверх игры, когда выйдут 24 часа. Снег на поле поиска ведёт себя как настоящий: катайте комья и лепите снеговика мышкой.",
+    "setup_version": 94,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v94/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
