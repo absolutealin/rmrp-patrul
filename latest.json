@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 90,
-    "notes": "Приказ: убраны линии под датой и номером.",
-    "setup_version": 90,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v90/RMRP_PATRUL_Setup.exe"
+    "version": 91,
+    "notes": "Снежный двор: лепите снеговика мышкой, одевайте его в форму, кидайте снежки, рейд на 30 секунд. Пока вы в игре, снег не рисуется и FPS не падает.",
+    "setup_version": 91,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v91/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
