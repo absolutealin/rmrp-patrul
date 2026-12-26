@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 84,
-    "notes": "Праздничное оформление: снег под Новый год, салют 9 мая и 10 ноября, конфетти в День ГИБДД. Выключается в настройках.",
-    "setup_version": 84,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v84/RMRP_PATRUL_Setup.exe"
+    "version": 85,
+    "notes": "Предписания: «ГИБДД → Предписание». Вводите водителя и машину, программа делает готовый документ в PDF или картинкой. Свою печать и подпись загружаете один раз.",
+    "setup_version": 85,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v85/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
