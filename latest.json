@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 88,
-    "notes": "Предписание: убрана строка внизу листов.",
-    "setup_version": 88,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v88/RMRP_PATRUL_Setup.exe"
+    "version": 89,
+    "notes": "Приказы: «ГИБДД → Приказ». Назначить, снять с должности, повысить или понизить в звании, уволить, взыскание, благодарность. PDF и фото, своя печать и подпись.",
+    "setup_version": 89,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v89/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
