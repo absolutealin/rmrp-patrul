@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 87,
-    "notes": "Предписание: можно вписать свой номер, PDF и фото сохраняются одной кнопкой в папку со скриншотами. Время всегда по Москве.",
-    "setup_version": 87,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v87/RMRP_PATRUL_Setup.exe"
+    "version": 88,
+    "notes": "Предписание: убрана строка внизу листов.",
+    "setup_version": 88,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v88/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
