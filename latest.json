@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 95,
-    "notes": "Быстрый поиск поверх игры: Ctrl+F12 возвращает печать в открытую строку. Предписания и приказы: два листа на одной картинке, можно сохранить только фото без PDF. Срок в предписании всегда полные 24 часа.",
-    "setup_version": 95,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v95/RMRP_PATRUL_Setup.exe"
+    "version": 96,
+    "notes": "Предписание: рукописная подпись водителя за копию, ставится сама по имени и фамилии.",
+    "setup_version": 96,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v96/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
