@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 97,
-    "notes": "Предписание: рукописная подпись водителя за копию, с крупными инициалами и росчерком.",
-    "setup_version": 97,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v97/RMRP_PATRUL_Setup.exe"
+    "version": 98,
+    "notes": "Приказ: номер удостоверения пишется как «(уд. №- МВД-496-548)».",
+    "setup_version": 98,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v98/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
