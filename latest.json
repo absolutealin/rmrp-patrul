@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 99,
-    "notes": "Приказы сделаны точно по новым образцам: отступы, порядок слов, подпись и переносы.",
-    "setup_version": 99,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v99/RMRP_PATRUL_Setup.exe"
+    "version": 100,
+    "notes": "Приказ: линии под датой и номером и шрифт Marck Script, как на образце.",
+    "setup_version": 100,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v100/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
