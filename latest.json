@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 96,
-    "notes": "Предписание: рукописная подпись водителя за копию, ставится сама по имени и фамилии.",
-    "setup_version": 96,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v96/RMRP_PATRUL_Setup.exe"
+    "version": 97,
+    "notes": "Предписание: рукописная подпись водителя за копию, с крупными инициалами и росчерком.",
+    "setup_version": 97,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v97/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
