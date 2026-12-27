@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 100,
-    "notes": "Приказ: линии под датой и номером и шрифт Marck Script, как на образце.",
-    "setup_version": 100,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v100/RMRP_PATRUL_Setup.exe"
+    "version": 101,
+    "notes": "Приказ: в номере удостоверения тире ставится само после трёх цифр.",
+    "setup_version": 101,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v101/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
