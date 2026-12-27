@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 101,
-    "notes": "Приказ: в номере удостоверения тире ставится само после трёх цифр.",
-    "setup_version": 101,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v101/RMRP_PATRUL_Setup.exe"
+    "version": 102,
+    "notes": "Улучшено:\n• В приказах и предписаниях печать лежит поверх текста, а подпись поверх печати и текста.",
+    "setup_version": 102,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v102/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
