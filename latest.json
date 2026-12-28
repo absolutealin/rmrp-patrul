@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 104,
-    "notes": "Улучшено:\n• Меню ГИБДД короче: разделы «Приказ» и «Документы» убраны из общей версии. Предписания работают как раньше.",
-    "setup_version": 104,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v104/RMRP_PATRUL_Setup.exe"
+    "version": 105,
+    "notes": "Улучшено:\n• Небольшие внутренние правки, в работе программы ничего не меняется.",
+    "setup_version": 105,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v105/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
