@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 102,
-    "notes": "Улучшено:\n• В приказах и предписаниях печать лежит поверх текста, а подпись поверх печати и текста.",
-    "setup_version": 102,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v102/RMRP_PATRUL_Setup.exe"
+    "version": 103,
+    "notes": "Новое:\n• Вкладка «Документы»: отчёт ОБ, отчёт ОСВ и чистый бланк. Впишите числа, лишние пункты уберите крестиком.\n• Приказ о дисциплинарном взыскании по образцу, статьи из Устава от 25.12.2026.\n• Приказ о внесении изменений в другой приказ.\n• Отчёты хранятся отдельно, в папке «Отчёты». Приказы, как и раньше, в папке «Приказы».",
+    "setup_version": 103,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v103/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 77,
