@@ -1,0 +1,79 @@
+name: Sync README download links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - latest.json
+      - .github/workflows/sync-readme.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-readme-download-links
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sync both public installer links to the current manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync } from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+          function syncReadme(readme, manifest, verifyAsset) {
+            const root = "https://github.com/absolutealin/rmrp-patrul/releases/download/";
+            const targets = [
+              { version: manifest.pc?.setup_version, url: manifest.pc?.setup, tagPrefix: "pc-v", name: "RMRP_PATRUL_Setup.exe" },
+              { version: manifest.apk?.build, url: manifest.apk?.url, tagPrefix: "apk-", name: "RMRP_PATRUL.apk" }
+            ];
+            for (const {version,url,tagPrefix,name} of targets) {
+              if (!Number.isSafeInteger(version) || version < 1 || url !== `${root}${tagPrefix}${version}/${name}`) {
+                throw new Error(`Invalid public manifest URL for ${name}`);
+              }
+              const re = new RegExp(`\\]\\(${root.replace(/[.*+?^$\x7B\x7D()|[\]\\]/g, "\\$&")}${tagPrefix}[0-9]+/${name.replace(".", "\\.")}\\)`, "g");
+              const matches = [...readme.matchAll(re)];
+              if (matches.length !== 1) throw new Error(`Expected exactly one README download link for ${name}; found ${matches.length}`);
+              verifyAsset(`${tagPrefix}${version}`, name, url);
+              readme = readme.replace(re, `](${url})`);
+            }
+            return readme;
+          }
+          const readme = readFileSync('README.md', 'utf8');
+          const manifest = JSON.parse(readFileSync('latest.json', 'utf8'));
+          const verifyAsset = (tag, name, url) => {
+            const release = JSON.parse(execFileSync('gh', ['api', 'repos/absolutealin/rmrp-patrul/releases/tags/' + tag], {encoding:'utf8'}));
+            if (release.draft || !release.assets.some(asset => asset.name === name && asset.browser_download_url === url && asset.state === 'uploaded' && asset.size > 0)) {
+              throw new Error('Public installer not available: ' + tag + '/' + name);
+            }
+          };
+          const updated = syncReadme(readme, manifest, verifyAsset);
+          if (updated !== readme) writeFileSync('README.md', updated, 'utf8');
+          NODE
+            if git diff --quiet -- README.md; then
+              echo "README already matches the public manifest."
+              exit 0
+            fi
+            git add -- README.md
+            git commit -m "Sync README installer links with latest.json"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo "Could not sync README after concurrent updates." >&2
+          exit 1
