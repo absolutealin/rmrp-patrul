@@ -6,8 +6,8 @@
     "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v108/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
-    "build": 78,
-    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-78/RMRP_PATRUL.apk",
+    "build": 79,
+    "url": "https://github.com/absolutealin/rmrp-patrul/releases/download/apk-79/RMRP_PATRUL.apk",
     "notes": "Предписания на телефоне: PDF и фото, своя печать и подпись, отправка в один тап, уведомление через 24 часа. Законы на 29.12.2026."
   }
 }
