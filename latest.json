@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": 108,
+    "version": 109,
     "notes": "Улучшено:\n• Небольшие внутренние правки, в работе программы ничего не меняется.",
-    "setup_version": 108,
-    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v108/RMRP_PATRUL_Setup.exe"
+    "setup_version": 109,
+    "setup": "https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v109/RMRP_PATRUL_Setup.exe"
   },
   "apk": {
     "build": 79,
