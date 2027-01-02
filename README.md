@@ -4,7 +4,7 @@
 
 ## Скачать и установить
 
-- **Windows 10/11:** [скачать установщик](https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v108/RMRP_PATRUL_Setup.exe). Запустите файл и откройте приложение через значок на рабочем столе. Python не нужен.
+- **Windows 10/11:** [скачать установщик](https://github.com/absolutealin/rmrp-patrul/releases/download/pc-v109/RMRP_PATRUL_Setup.exe). Запустите файл и откройте приложение через значок на рабочем столе. Python не нужен.
 - **Android:** [скачать APK](https://github.com/absolutealin/rmrp-patrul/releases/download/apk-79/RMRP_PATRUL.apk). Откройте файл на телефоне и установите приложение.
 - [Все версии приложения](https://github.com/absolutealin/rmrp-patrul/releases).
 
